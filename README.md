@@ -15,8 +15,8 @@ Please refer to the paper.
 
 
 
-
-# Project Information
+#Project Information
+-------------------------------------------------------------------------------------------------------------
 
 
 Copyright (c) HP-NTU Digital Manufacturing Corporate Lab, Nanyang Technological University, Singapore.

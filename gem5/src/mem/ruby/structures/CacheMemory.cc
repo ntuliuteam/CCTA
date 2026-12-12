@@ -39,6 +39,12 @@
  * OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
  */
 
+
+# Modifications:
+# Copyright (c) 2026 Nanyang Technological University.
+# Modified for integration with CCTA.
+
+
 #include "mem/ruby/structures/CacheMemory.hh"
 
 #include "base/compiler.hh"

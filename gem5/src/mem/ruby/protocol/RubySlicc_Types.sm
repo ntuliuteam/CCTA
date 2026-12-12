@@ -48,6 +48,10 @@
 // undefined declaration error.
 //
 
+# Modifications:
+# Copyright (c) 2026 Nanyang Technological University.
+# Modified for integration with CCTA.
+
 structure(MessageBuffer, buffer="yes", inport="yes", outport="yes",
                          external = "yes", primitive="yes") {
   // NOTE: it's recommended to use SLICC's built in resource stall management.

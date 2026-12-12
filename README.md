@@ -1,5 +1,4 @@
 # Cache Coherence Traffic Analysis (CCTA)
--------------------------------------------------------------------------------------------------------------
 
 A gem5-based platform that captures, analyzes, and exports realistic cache-coherence traffic generated during full-system application execution. CCTA supports diverse cache coherence protocols, including MESI and MOESI, enabling researchers to investigate coherence communication across different workloads, cache hierarchies, and protocol configurations. It provides reusable traffic traces and statistical analyses for downstream NoC and computer architecture studies.
 
@@ -16,7 +15,7 @@ Please refer to the paper.
 
 
 # Project Information
--------------------------------------------------------------------------------------------------------------
+
 
 Copyright (c) HP-NTU Digital Manufacturing Corporate Lab, Nanyang Technological University, Singapore.
 

@@ -5,7 +5,7 @@ A gem5-based platform that captures, analyzes, and exports realistic cache-coher
 #How to use it
 -------------------------------------------------------------------------------------------------------------
 
-The directory structure follows the original gem5 organization to facilitate code navigation and customization. To use CCTA, users need to modify the relevant source files under the `gem5/src` directory to integrate CCTA functionalities for capturing and collecting cache-coherence traffic metrics. The required modifications may vary depending on the target cache coherence protocol and system configuration.
+The directory structure follows the original gem5 organization to facilitate code navigation and customization. To use CCTA, users need to modify the relevant source files under the `gem5/src` directory to integrate CCTA functionalities for capturing and collecting cache-coherence traffic metrics. The required modifications may vary depending on the target cache coherence protocol and system configuration. All collected metrics are directly recorded in gem5's default output files. We also provide a reference script (extract_coherence_stats.py) to extract, consolidate, and analyze the coherence-related metrics from these output files.
 
 
 #Results

@@ -2,7 +2,7 @@
 
 CCTA is developed based on the gem5 simulator.
 
-Project: gem5
+Project: gem5 v23.1.0.0
 
 Website: https://www.gem5.org/
 
